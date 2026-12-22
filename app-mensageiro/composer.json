@@ -1,0 +1,15 @@
+{
+    "name": "manoel/app_mensageiro",
+    "authors": [
+        {
+            "name": "Manoel Ribeiro",
+            "email": "mribeiro81@hotmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "src\\": "src/"
+        }
+    }
+}

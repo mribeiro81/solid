@@ -1,0 +1,18 @@
+{
+    "name": "manoel/app-carrinho-compra",
+    "autoload": {
+        "psr-4": {
+            "src\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Manoel Ribeiro",
+            "email": "mribeiro81@hotmail.com"
+        }
+    ],
+    "require": {},
+    "require-dev": {
+        "phpunit/phpunit": "~11.0"
+    }
+}
